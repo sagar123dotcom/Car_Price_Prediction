@@ -1,0 +1,146 @@
+
+body {
+    background-color: #0b0f12;
+    color: #F8F9FA;
+}
+
+.bg-panel {
+    background-color: #0f1720;
+}
+
+.bg-dark {
+    background-color: #071019 !important;
+}
+
+.btn-warning {
+    background-color: #ffd166;
+    border-color: #ffd166;
+    color: #000;
+}
+
+.btn-warning:hover {
+    background-color: #e6bc5c;
+    border-color: #e6bc5c;
+}
+
+.btn-success {
+    background-color: #00b894;
+    border-color: #00b894;
+}
+
+.btn-success:hover {
+    background-color: #009d7e;
+    border-color: #009d7e;
+}
+
+.btn-purple {
+    background-color: #9b5de5;
+    border-color: #9b5de5;
+    color: white;
+}
+
+.btn-purple:hover {
+    background-color: #8a4bd9;
+    border-color: #8a4bd9;
+}
+
+.btn-pink {
+    background-color: #f78fb3;
+    border-color: #f78fb3;
+    color: #000;
+}
+
+.btn-pink:hover {
+    background-color: #f57aa4;
+    border-color: #f57aa4;
+}
+
+.btn-info {
+    background-color: #00a8ff;
+    border-color: #00a8ff;
+    color: #000;
+}
+
+.btn-info:hover {
+    background-color: #0097e6;
+    border-color: #0097e6;
+}
+
+.btn-orange {
+    background-color: #ff9f1c;
+    border-color: #ff9f1c;
+    color: #000;
+}
+
+.btn-orange:hover {
+    background-color: #e68f19;
+    border-color: #e68f19;
+}
+
+.table-dark {
+    --bs-table-bg: #071019;
+    --bs-table-striped-bg: #0d1a27;
+    --bs-table-hover-bg: #132435;
+    --bs-table-border-color: #1a2f42;
+}
+
+.table th {
+    color: #1dd3b0;
+    border-color: #1a2f42;
+}
+
+.form-control, .form-select {
+    background-color: #1a2435;
+    border: 1px solid #2d3e50;
+    color: #F8F9FA;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #1a2435;
+    border-color: #1dd3b0;
+    box-shadow: 0 0 0 0.25rem rgba(29, 211, 176, 0.25);
+    color: #F8F9FA;
+}
+
+.form-label {
+    color: #F8F9FA;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #071019;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1dd3b0;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #17b899;
+}
+
+.modal-content {
+    border: 1px solid #2d3e50;
+}
+
+.modal-header {
+    border-bottom: 1px solid #2d3e50;
+}
+
+.modal-footer {
+    border-top: 1px solid #2d3e50;
+}
+
+@media (max-width: 768px) {
+    .btn {
+        margin-bottom: 5px;
+    }
+    
+    .float-end {
+        float: none !important;
+    }
+}
